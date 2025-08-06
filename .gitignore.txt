@@ -1,0 +1,24 @@
+# Ignore build files
+*.o
+*.out
+*.exe
+*.obj
+*.ptx
+
+# Ignore binary executable
+matmul
+
+# CUDA compilation files
+*.cu.*
+*.linkinfo
+
+# VSCode or CLion IDE folders
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Output data files
+out_mat.txt
